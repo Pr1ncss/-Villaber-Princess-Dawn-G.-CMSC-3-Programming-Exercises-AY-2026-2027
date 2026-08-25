@@ -1,2 +1,2 @@
-# -Villaber-Princess-Dawn-G.-CMSC-3-Programming-Exercises-AY-2026-2027
+# Villaber-Princess-Dawn-G.-CMSC-3-Programming-Exercises-AY-2026-2027
 CMSC 3 Programming Exercises and Laboratory Activities
